@@ -1,0 +1,15 @@
+<div id="home" class="active_screen">
+	<h1>¡¡¡¡Bienvenido!!!!!</h1>
+	<div class="seccion-nombre">
+		<input
+		type="text"
+		[(ngModel)]="inputTemporal"
+		placeholder="Introduce texto aqui..."
+		(keyup.enter)="validarEnter()"
+		>
+		<div id="resultado">
+			<p>{{textoIntroducido}}</p>
+		</div>
+		<button (click)="changeScreen('details')" id="btn-about">About me</button>
+	</div>
+</div>
